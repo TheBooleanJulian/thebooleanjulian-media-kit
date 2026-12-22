@@ -1,8 +1,9 @@
 # TheBooleanJulian media kit
 
-The page to send when someone asks for the TheBooleanJulian logo: https://media-kit.thebooleanjulian.dev (not deployed yet).
+The page to send when someone asks for the TheBooleanJulian logo: https://media-kit.thebooleanjulian.dev.
 
 A static site on Cloudflare Workers. Everything served is in `public/`, committed, with no build on deploy.
+Cloudflare Workers Builds deploys every push to `main`. Work on `feature/*`, PR into `dev`, then PR `dev` into `main`.
 Sister site: [accurova-media-kit](https://github.com/TheBooleanJulian/accurova-media-kit), same layout and build script.
 
 ## What is in it
