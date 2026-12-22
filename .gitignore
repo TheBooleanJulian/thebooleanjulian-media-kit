@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+.wrangler/
+node_modules/
+desktop.ini
+*.url

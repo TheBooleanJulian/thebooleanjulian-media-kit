@@ -1,0 +1,3 @@
+# Only for rebuilding the logo files on your own machine. The site itself needs nothing.
+pillow
+resvg-py
