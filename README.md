@@ -36,7 +36,7 @@ python tools/build.py
 
 `logos/tbj-v2.png` is the original. `source/` holds vectors redrawn from it as exact lines and arcs in December 2026.
 Colours are sampled from it: cyan `#00f5fd`, magenta `#fb05bb`, red `#fa3039`.
-These are the logo's own colours, slightly different from the interface colours in tbj-brand.
+These are the logo's own colours, slightly different from the interface colours in thebooleanjulian-brand.
 
 The TheBooleanJulian name and logos belong to Julian Cheung. They are here so that others can refer to TheBooleanJulian,
 not for reuse. Site fonts (Chakra Petch, IBM Plex Sans, JetBrains Mono) are under the SIL Open Font License.
